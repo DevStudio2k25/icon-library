@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Icons Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Icon Gallery</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search icons..." />
+            </div>
+        </header>
+        
+        <div class="stats">
+            <span id="iconCount">Loading icons...</span>
+        </div>
+
+        <div class="grid" id="iconGrid">
+            <!-- Icons will be loaded here -->
+        </div>
+    </div>
+
+    <script src="icons-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
